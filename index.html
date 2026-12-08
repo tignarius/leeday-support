@@ -3,25 +3,47 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Help for Leeday: plan your own day, earn time for fun and agree on a deal.">
 <title>Leeday Support</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="home.css">
+<link rel="icon" href="icon.png">
 </head>
 <body>
-<header><a href="index.html">Leeday</a> <nav><a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a></nav></header>
+<header><a class="brand" href="index.html"><img class="" src="icon.png" alt="">Leeday</a><nav><a href="leeday-quick-guide.pdf">Quick Guide</a><a href="#help">Help</a><a href="#contact">Contact</a></nav></header>
 <main>
-<h1>Leeday Support</h1>
-<p>Your planner: you build the day, and agree on time for fun with a parent.</p>
-<h2>How do I add something to my day?</h2>
-<p>Drag a block from the column on the right onto the timeline.</p>
-<h2>When can I press Done?</h2>
-<p>After you press Start, once the share of the block in your deal has passed.</p>
-<h2>How does a parent answer a deal?</h2>
-<p>Open Our Deal, tap Ask a parent, then Hand to a parent. The parent enters their own 4-digit code. With Leeday Pro they can answer from their own phone.</p>
-<h2>We already bought Pro. How do we get it back?</h2>
-<p>Use the same Apple Account, open Leeday Pro and tap Restore purchases.</p>
-<h2>Contact</h2>
-<p>Ask a parent to email <a href="mailto:squareplayer.support@gmail.com">squareplayer.support@gmail.com</a>. Tell us what happened and which device you use.</p>
+<div class="hero">
+<h1>You build the day.</h1>
+<p>Drag blocks into place, finish what matters, and bank the minutes for fun.</p>
+<p><a class="button" href="leeday-quick-guide.pdf">Open the Quick Guide</a></p>
+<div class="tray" aria-hidden="true"><img class="" src="images/icon-school.png" alt=""><img class="" src="images/icon-meal.png" alt=""><img class="" src="images/icon-sleep.png" alt=""><img class="" src="images/icon-break.png" alt=""><img class="" src="images/icon-homework.png" alt=""><img class="" src="images/icon-reading.png" alt=""><img class="" src="images/icon-music.png" alt=""><img class="" src="images/icon-sports.png" alt=""><img class="" src="images/icon-games.png" alt=""><img class="" src="images/icon-media.png" alt=""><img class="" src="images/icon-friends.png" alt=""></div>
+<figure class="ipad"><img class="" src="images/week.jpg" alt="A week in Leeday on iPad: colored blocks for school, meals, homework, breaks and games, with the block icons down the right side"></figure>
+</div>
+
+<div class="day">
+<section class="slot routine"><p class="time">3 PM</p><div class="card"><img class="badge" src="images/icon-school.png" alt=""><h2>Put your day together</h2><p>Drag an icon from the right column onto the timeline. Hold a block to move it, or drag its bottom handle to make it longer.</p></div><div class="art"><figure class="shot"><img class="" src="images/days.jpg" alt="Three days side by side with School, Break, Media, Meal, Homework and Sleep blocks"></figure></div></section>
+<section class="slot must"><p class="time">4 PM</p><div class="card"><img class="badge" src="images/icon-homework.png" alt=""><h2>Start it, then finish it</h2><p>Tap Start on a Must Do. When enough time has passed, tap Done and its minutes fly into your energy.</p></div><div class="art"><ol class="flow">
+ <li><b>Start</b><img class="" src="images/timer.png" alt="A started Homework block with a countdown until Done opens"></li>
+ <li><b>Done</b><figure class="shot"><img class="" src="images/done-particles.jpg" alt="Glowing dots flying from the finished Homework block up to the energy gauge"></figure></li>
+ <li><b>Energy</b><img class="gauge" src="images/energy.png" alt="The energy gauge showing 60 minutes"></li></ol></div></section>
+<section class="slot fun"><p class="time">5 PM</p><div class="card"><img class="badge" src="images/icon-games.png" alt=""><h2>Spend it on fun</h2><p>Tap Start on a Fun block and Done whenever you stop. Only the minutes you used leave your energy; the rest stays for the week.</p></div><div class="art"><ol class="flow">
+ <li><b>Playing</b><img class="" src="images/fun-running.png" alt="A running Media block turning pale from the right as time is used"></li>
+ <li><b>Done</b><img class="" src="images/fun-used.png" alt="The finished Media block marked 26 min used"></li>
+ <li><b>Energy</b><figure class="shot"><img class="" src="images/spend-particles.jpg" alt="The energy gauge counting down by 26 minutes as glowing dots leave it"></figure></li></ol></div></section>
+<section class="slot custom"><p class="time">6 PM</p><div class="card"><img class="badge tile" src="images/menu-new.png" alt=""><h2>Make it yours</h2><p>Make a new block with its own name, icon and color. The three dots under the column open everything else.</p></div><div class="art"><div class="pair"><figure class="shot"><img class="" src="images/new-block.jpg" alt="The New Block screen with icons and a color bar"></figure><figure class="shot"><img class="" src="images/menu.jpg" alt="The options menu: Clear Day, Repeat Week, Edit Block, New Block, My Week, Our Deal, Leeday Pro"></figure></div></div></section>
+<section class="slot deal"><p class="time">7 PM</p><div class="card"><img class="badge" src="images/icon-friends.png" alt=""><h2>Agree on it together</h2><p>In Our Deal, pick how much fun an hour of Must Do earns. Tap Ask a parent, then Hand to a parent, and they approve it with their own code.</p><p>With Leeday Pro, a parent can answer from their own phone.</p></div><div class="art"><ol class="deal-steps"><li>Choose the terms</li><li>Ask a parent</li><li>Approve together</li></ol></div></section>
+</div>
+
+<section id="help" class="help"><h2>Questions</h2>
+<details><summary>When can I press Done?</summary><p>After you press Start, once the share of the block set in your deal has passed. Without a deal it is a quarter of the block.</p></details>
+<details><summary>What is energy?</summary><p>Minutes you bank by finishing Must Dos. Fun blocks use them. Unused minutes reset to 0 every Monday. Fun is never locked.</p></details>
+<details><summary>What can a parent see on their phone?</summary><p>This week’s and next week’s plan, which Must Dos were finished, and the deals. Not start times or Fun time.</p></details>
+<details><summary>What is in Leeday Pro?</summary><p>Apple Watch, sync across your devices, a parent’s own phone, Repeat Week and Copy Day, a longer My Week and more icons. Ask a parent before buying.</p></details>
+<details><summary>We already bought Pro. How do we get it back?</summary><p>Use the same Apple Account, open Leeday Pro and tap Restore purchases.</p></details>
+</section>
+
+<section id="contact" class="contact"><h2>Still stuck?</h2><p>Tell us what happened and which device you use. If you’re under 13, ask a parent to email.</p>
+<p><a class="button" href="mailto:squareplayer.support@gmail.com">Email Leeday Support</a></p><p><a href="mailto:squareplayer.support@gmail.com">squareplayer.support@gmail.com</a></p></section>
 </main>
-<footer>© 2026 SquarePlayer · <a href="mailto:squareplayer.support@gmail.com">squareplayer.support@gmail.com</a></footer>
+<footer><span>© 2026 SquarePlayer</span><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></footer>
 </body>
 </html>
