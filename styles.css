@@ -1,23 +1,23 @@
 @import url(fonts/fonts.css);
-body{font:17px/1.6 Nunito,ui-rounded,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#23213a;background:#fffdf4}
+body{font:17px/1.6 Nunito,ui-rounded,system-ui,sans-serif;max-width:720px;margin:0 auto;padding:24px;color:#1b2540;background:#fff}
 header{display:flex;justify-content:space-between;font-weight:800}
 nav a{margin-left:16px}
-a{color:#4b46c8}
+a{color:#4b52d6}
 h1{font-size:36px;line-height:1.2}
 h2{font-size:22px;margin-top:32px}
-footer{margin-top:48px;font-size:14px;color:#6b6880}
+footer{margin-top:48px;font-size:14px;color:#666e88}
 
 /* the home page */
 body.home{max-width:960px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit;font-size:22px}
 .brand img{border-radius:10px}
 .home h1{font-size:clamp(40px,7vw,64px);margin:8px 0}
-.home h1 em{font-style:normal;color:#4b46c8}
+.home h1 em{font-style:normal;color:#4b52d6}
 .home h2{font-size:32px;margin-top:4px}
 .eyebrow{font-size:13px;font-weight:800;letter-spacing:.12em;color:#8a63d2;margin-bottom:0}
 .home section{margin-top:64px}
 .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
-.button{display:inline-block;background:#4b46c8;color:#fff;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;margin-right:12px}
+.button{display:inline-block;background:#4b52d6;color:#fff;border-radius:999px;padding:12px 22px;font-weight:800;text-decoration:none;margin-right:12px}
 .device{margin:0;background:#fff;border:8px solid #23213a;border-radius:36px;padding:16px;box-shadow:0 20px 40px #23213a22;transform:rotate(2deg)}
 .top{display:flex;justify-content:space-between;margin-bottom:10px;font-weight:800}
 .top span{background:#f1ebff;border-radius:99px;padding:0 10px;color:#6a45d8}
